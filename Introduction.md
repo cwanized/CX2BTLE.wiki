@@ -9,30 +9,49 @@ Variant A represents the the board that connects to the console (Atari and compa
 
 ### Interfaces 
 
+#### D-SUB9 Connector
+Connect Atari or compatible devices
+
 #### Bluetooth LE - SERVER
 ESP32 acts as BTLE-SERVER
 
-### Dipswitch DP1
-Used to select channel 1*4
+#### Dipswitch DP1
+Used to select channel 1*4  (must correspond to _B-Board)
 
 00 = Channel 1
 01 = Channel 2
 10 = Channel 3
 11 = Channel 4
 
-### Pushbutton BT1
+#### Pushbutton BT1
 Long = initate Pairing sequence with _B-Board
 3 x short = Start Wifi-Module, manual config mode (e.g. if its not possible to autodetect which controller type (Atari, Sega etc) is connected. Will start ESP32's internal Webserver, aquires IP by DHCP and provides webportal to configure advanced settings
 
+### Powersupply
+5V powered by Atari
+
 ## CXBTLE_B
 Variant B is the module where the peripherals will be connected, such as the original CX40 Atari joystick. Which devices will be supported is still under investigations
-### Bluetooth LE - CLIENT
+
+### Interfaces 
+
+#### D-SUB9 Connector
+Connect Atari CX40 or compatible peripherals
+
+#### Bluetooth LE - SERVER
 ESP32 acts as BTLE-SERVER
 
-### Dipswitch DP1
-Used to select channel 1*4
+#### Dipswitch DP1
+Used to select channel 1*4 (must correspond to _A-Board)
 
 00 = Channel 1
 01 = Channel 2
 10 = Channel 3
 11 = Channel 4
+
+#### Pushbutton BT1
+Long = initate Pairing sequence with _A-Board
+3 x short = Start Wifi-Module, manual config mode (e.g. if its not possible to autodetect which controller type (Atari, Sega etc) is connected. Will start ESP32's internal Webserver, aquires IP by DHCP and provides webportal to configure advanced settings
+
+### Powersupply
+3-5V /tbd) powered by cell battery
