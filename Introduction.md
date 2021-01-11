@@ -27,7 +27,7 @@ Used to select channel 1*4  (must correspond to _B-Board)
 * 10 = Channel 3
 * 11 = Channel 4
 
-#### Pushbutton BT1
+#### Pushbutton BTN1
 * 1 x Long = initate Pairing sequence with _B-Board
 
 * 1 x short =  Soft-reset
@@ -60,7 +60,7 @@ Used to select channel 1*4 (must correspond to _A-Board)
 * 10 = Channel 3
 * 11 = Channel 4
 
-#### Pushbutton BT1
+#### Pushbutton BTN1
 * 1 x Long = initate Pairing sequence with _A-Board
 
 * 1 x short =  Soft-reset
