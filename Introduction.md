@@ -16,7 +16,7 @@ Connect Atari or compatible devices
 ESP32 acts as BTLE-SERVER
 
 Primarly used to be paired with _B-Board.
-If possible: Pair XBOX/PS/Any Bluetooth controller/PAD with _A-Board
+If possible: Pair XBOX/PS/Any Bluetooth controller/PAD with _A-Board.
 
 
 #### Dipswitch DP1
