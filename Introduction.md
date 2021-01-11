@@ -1,5 +1,5 @@
 # Overview
-
+![CX2BTLE Overview drawing](https://github.com/cwanized/CX2BTLE/blob/main/_Assetts/Figures/Overview/Folie1.PNG?raw=true)
 CX2BTLE consists of 2 boards, each containing a ESP32 microcontroller. ESP32 is choosen due to the ingegrated Wifi & Bluetooth stack.
 
 
