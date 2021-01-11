@@ -6,9 +6,33 @@ CX2BTLE consists of 2 boards, each containing a ESP32 microcontroller. ESP32 is 
 ## CXBTLE_A
 ![CX2BTLE Overview drawing](https://github.com/cwanized/CX2BTLE/blob/main/_Assetts/Figures/Overview/Folie2.PNG?raw=true)
 Variant A represents the the board that connects to the console (Atari and compatibles like Commodore 65)
-ESP32 acts as BTLE-Server
 
+### Interfaces 
+
+#### Bluetooth LE - SERVER
+ESP32 acts as BTLE-SERVER
+
+### Dipswitch DP1
+Used to select channel 1*4
+
+00 = Channel 1
+01 = Channel 2
+10 = Channel 3
+11 = Channel 4
+
+### Pushbutton BT1
+Long = initate Pairing sequence with _B-Board
+3 x short = Start Wifi-Module, manual config mode (e.g. if its not possible to autodetect which controller type (Atari, Sega etc) is connected. Will start ESP32's internal Webserver, aquires IP by DHCP and provides webportal to configure advanced settings
 
 ## CXBTLE_B
 Variant B is the module where the peripherals will be connected, such as the original CX40 Atari joystick. Which devices will be supported is still under investigations
-ESP32 acts as BTLE-Client
+### Bluetooth LE - CLIENT
+ESP32 acts as BTLE-SERVER
+
+### Dipswitch DP1
+Used to select channel 1*4
+
+00 = Channel 1
+01 = Channel 2
+10 = Channel 3
+11 = Channel 4
