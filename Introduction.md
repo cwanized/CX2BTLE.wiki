@@ -22,17 +22,19 @@ If possible: Pair XBOX/PS/Any Bluetooth controller/PAD with _A-Board
 #### Dipswitch DP1
 Used to select channel 1*4  (must correspond to _B-Board)
 
-00 = Channel 1
-01 = Channel 2
-10 = Channel 3
-11 = Channel 4
+* 00 = Channel 1
+* 01 = Channel 2
+* 10 = Channel 3
+* 11 = Channel 4
 
 #### Pushbutton BT1
-Long = initate Pairing sequence with _B-Board
+* Long = initate Pairing sequence with _B-Board
 
-3 x short = Start Wifi-Module, manual config mode (e.g. if its not possible to autodetect which controller type (Atari, Sega etc) is connected. Will start ESP32's internal Webserver, aquires IP by DHCP and provides webportal to configure advanced settings. 
+* 3 x short = Start Wifi-Module, manual config mode (e.g. if its not possible to autodetect which controller type (Atari, Sega etc) is connected. Will start ESP32's internal Webserver, aquires IP by DHCP and provides webportal to configure advanced settings. 
 
-During "normal operation" Wifi is not required / used to save battery life.
+* During "normal operation" Wifi is not required / used to save battery life.
+
+* Might be used for advanced debugging information / Flashing of ESP32
 
 ### Powersupply
 5V powered by Atari
@@ -51,17 +53,19 @@ ESP32 acts as BTLE-SERVER
 #### Dipswitch DP1
 Used to select channel 1*4 (must correspond to _A-Board)
 
-00 = Channel 1
-01 = Channel 2
-10 = Channel 3
-11 = Channel 4
+* 00 = Channel 1
+* 01 = Channel 2
+* 10 = Channel 3
+* 11 = Channel 4
 
 #### Pushbutton BT1
-Long = initate Pairing sequence with _A-Board
+* Long = initate Pairing sequence with _A-Board
 
-3 x short = Start Wifi-Module, manual config mode (e.g. if its not possible to autodetect which controller type (Atari, Sega etc) is connected. Will start ESP32's internal Webserver, aquires IP by DHCP and provides webportal to configure advanced settings
+* 3 x short = Start Wifi-Module, manual config mode (e.g. if its not possible to autodetect which controller type (Atari, Sega etc) is connected. Will start ESP32's internal Webserver, aquires IP by DHCP and provides webportal to configure advanced settings
 
-During "normal operation" Wifi is not required / used to save battery life.
+* During "normal operation" Wifi is not required / used to save battery life.
+
+* Might be used for advanced debugging information / Flashing of ESP32
 
 ### Powersupply
 3-5V /tbd) powered by cell battery
